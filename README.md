@@ -8,7 +8,7 @@ Soy estudiante de **Ciencia de Datos**, con enfoque en desarrollo de software re
 Me especializo en **desarrollo web completo (Frontend + Backend)** usando tecnologías modernas como **React (TSX)**, **Spring Boot (Java)** y **Django (Python)**.
 
 Me muevo entre diferentes áreas: desarrollo, datos, redes, Linux, ciberseguridad…  
-Siempre aprendiendo, siempre construyendo.
+
 
 ---
 
@@ -66,7 +66,7 @@ Siempre aprendiendo, siempre construyendo.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redhat/redhat-original.svg" width="55"/>
 </p>
 
-- Linux (incluyendo uso de Kali)  
+- Linux (incluyendo uso de Kali & Arch)  
 - Redes LAN, routing, VLANs  
 - Packet Tracer  
 - Ciberseguridad básica  
